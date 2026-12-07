@@ -1,0 +1,17 @@
+{
+  "name": "quantum-proof",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^24.6.0"
+  },
+  "scripts": {
+    "test": "node verify.mjs",
+    "verify:openssl4": "node verify.mjs --openssl4"
+  },
+  "dependencies": {
+    "@noble/hashes": "2.4.0",
+    "@noble/post-quantum": "0.7.1"
+  }
+}

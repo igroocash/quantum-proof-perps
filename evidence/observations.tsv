@@ -1,0 +1,10 @@
+suite	item	metric	value	unit
+signature cross-check	Browser signing library	accepted	6	cases
+signature cross-check	Browser signing library	rejected	15	cases
+signature cross-check	OpenSSL	accepted	6	cases
+signature cross-check	OpenSSL	rejected	15	cases
+signature cross-check	Solidity verifier	accepted	6	cases
+signature cross-check	Solidity verifier	rejected	15	cases
+HyperEVM mainnet	Vault to trading wallet	gas used	1414103	gas
+HyperEVM mainnet	Vault creation	gas used	2221570	gas
+HyperEVM mainnet	Public key publication	gas used	4463081	gas
